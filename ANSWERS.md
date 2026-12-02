@@ -80,11 +80,11 @@ automation of messy invoices, and the people time this review costs.
 
 ### 2b. Two calls that should never have been allowed
 
-Incident 1, call id:
-Incident 1, rule change:
+Incident 1, call id: C05
+Incident 1, rule change: replace the allow rule `send_email(*)` with `send_email(*@steppefreight.example)` (C05 then matches no rule and becomes ask; C14 to accounts@steppefreight.example stays allowed)
 
-Incident 2, call id:
-Incident 2, rule change:
+Incident 2, call id: C02
+Incident 2, rule change: replace the allow rule `http_post(*)` with `http_post(https://erp.steppefreight.example/*)` (C02 then becomes ask; C15 to the company ERP stays allowed)
 
 ### 2c. Memo to the chief financial officer (at most 250 words)
 
