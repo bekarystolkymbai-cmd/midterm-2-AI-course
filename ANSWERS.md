@@ -1,8 +1,8 @@
 # Midterm 2: answers
 
-GitHub username:
-Session code:
-Fingerprint:
+GitHub username: bekarystolkymbai-cmd
+Session code: PEPPER-36
+Fingerprint: bcf367a7
 
 > Fill in the three lines above from `my_data/DATA.md`. Do not rename headings or table columns: a script reads the numbers.
 > Write only in the empty cells and lines. Rates as 0.85 or 85 %. Numbers without thousands separators, with a
