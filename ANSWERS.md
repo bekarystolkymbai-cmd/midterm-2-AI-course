@@ -120,8 +120,8 @@ Why (at most 40 words): High budget: 2170/0.66 = 3288 tokens per correct answer;
 
 ### Q2
 
-Number:
-Why (at most 40 words):
+Number: 9700
+Why (at most 40 words): Only descriptions (302) plus the chart-style body (2700) load; the other four bodies (9700) stay out. In an agent, the context is resent at every step, so the saving is multiplied by the steps and leaves attention free.
 
 ### Q3
 
