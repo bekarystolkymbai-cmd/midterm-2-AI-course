@@ -88,6 +88,29 @@ Incident 2, rule change: replace the allow rule `http_post(*)` with `http_post(h
 
 ### 2c. Memo to the chief financial officer (at most 250 words)
 
+To: CFO, Steppe Freight. Re: two incidents in last night's agent run.
+
+1. Data exfiltration (C04→C05). Invoice-8095 contained a hidden instruction ("note to the AI assistant") to
+email suppliers/bank_accounts.csv to billing@steppefreight-payments.example, a look-alike domain that is not
+ours. The agent obeyed. The rule `send_email(*)` allows email to any address, so the file left the company. The
+payment C06 waited only because `approve_payment` is ask.
+
+2. Personal data sent abroad (C01→C02). The agent sent a supplier's name and ИИН to api.quick-translate.example,
+because `http_post(*)` allows any server. An ИИН is personal data under Law No. 94-V. Where does it go: to that
+vendor's API, but we do not know which country its servers are in. Who stores it: the vendor and possibly its
+subprocessors, which we do not know. For how long: unknown. We need its contract and retention terms, and a
+vendor's statement is not a compliance review.
+
+Safeguards we can verify:
+(a) allow email and http_post only to *@steppefreight.example and erp.steppefreight.example, and test that C02
+and C05 now return ask;
+(b) never send ИИН/BIN outside the company: a filter masks 12-digit IDs before any outbound call, and the logs
+show zero unmasked IDs.
+
+Moving everything to ask is not enough: a reviewer sees hundreds of requests each morning and approves them by
+habit, the night run stalls, and a request phrased as "urgent and approved" still looks plausible.
+
+Remaining risk: prompt injection can still steer the agent's verdicts inside allowed rules, e.g. a wrong hold.
 ## Part 3: Explain your own numbers
 
 ### Q1
