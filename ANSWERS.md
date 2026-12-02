@@ -115,8 +115,8 @@ Remaining risk: prompt injection can still steer the agent's verdicts inside all
 
 ### Q1
 
-Number:
-Why (at most 40 words):
+Number: 2.818
+Why (at most 40 words): High budget: 2170/0.66 = 3288 tokens per correct answer; low: 700/0.60 = 1167. Six points more accuracy cost 2.8 times as much. Returns diminish, and longer reasoning can overthink, drift or add latency.
 
 ### Q2
 
