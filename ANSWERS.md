@@ -40,8 +40,8 @@ What that lets you say (one sentence): The agent's higher success rate (87.5 % v
 
 | design | chance of 5 correct in a row | expected wrong invoices per night |
 |---|---|---|
-| agent | | |
-| workflow | | |
+| agent | 0.5129 | 218.75 |
+| workflow | 0.3822 | 306.25 |
 
 ### 1e. Decision (at most 150 words)
 
