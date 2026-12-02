@@ -130,8 +130,8 @@ Why (at most 40 words): G_0 = 500 + 0.8(−300) + 0.64(800) + 0.512(1000) = 1284
 
 ### Q4
 
-Number:
-Why (at most 40 words):
+Number: -140000
+Why (at most 40 words): The reward prefers fast (500 > 150): 400×400 − 100×3000 = −140000 KZT. Better: +400 per correct, −3000 per wrong close. The agent could still game it by closing only easy invoices or hiding errors until after audit.
 
 ### Q5
 
