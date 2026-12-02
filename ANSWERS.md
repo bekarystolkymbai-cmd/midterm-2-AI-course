@@ -45,9 +45,16 @@ What that lets you say (one sentence): The agent's higher success rate (87.5 % v
 
 ### 1e. Decision (at most 150 words)
 
-Chosen design (agent / workflow / hybrid):
+Chosen design (agent / workflow / hybrid): hybrid
 
-(Your decision, using cost, intervals, the invoice types and reliability. Say what you give up.)
+The intervals overlap ([0.739, 0.945] vs [0.681, 0.913]), so the agent has not earned extra autonomy: its
+advantage is not shown. It costs 2.66 times as much (7732 vs 2907 USD a year). So plain kzt and usd invoices
+go to the workflow: kzt is 15/16 vs 16/16 and usd is 10/12 for both, at a third of the cost. Messy invoices are
+served worst by both designs (agent 9/12, workflow 8/12), so neither closes them automatically: the workflow
+drafts a verdict and a person reviews it.
+Even the better design would close about 219 invoices a night wrongly, and the chance of 5 correct in a row is
+only 0.51, so a person checks a sample. What I give up: the agent's possible small accuracy gain, full overnight
+automation of messy invoices, and the people time this review costs.
 
 ## Part 2: The harness that says no
 
