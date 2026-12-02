@@ -135,5 +135,5 @@ Why (at most 40 words): The reward prefers fast (500 > 150): 400×400 − 100×3
 
 ### Q5
 
-Number:
-Why (at most 40 words):
+Number: 158760
+Why (at most 40 words): 35·9·3·7·8 = 52920 states × 3 actions. An approximator generalises to similar or unseen states and needs fewer parameters. But it can generalise wrongly, become unstable and give confident, hard-to-explain wrong actions.
