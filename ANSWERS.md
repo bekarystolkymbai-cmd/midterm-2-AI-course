@@ -25,16 +25,16 @@ Fingerprint: bcf367a7
 
 | design | correct (of 40) | success rate | lower | upper |
 |---|---|---|---|---|
-| agent | | | | |
-| workflow | | | | |
+| agent | 35 | 0.875 | 0.7389 | 0.9454 |
+| workflow | 33 | 0.825 | 0.6805 | 0.9125 |
 
 | design | kzt (of 16) | usd (of 12) | messy (of 12) |
 |---|---|---|---|
-| agent | | | |
-| workflow | | | |
+| agent | 16 | 10 | 9 |
+| workflow | 15 | 10 | 8 |
 
-Do the two overall intervals overlap (yes / no):
-What that lets you say (one sentence):
+Do the two overall intervals overlap (yes / no): yes
+What that lets you say (one sentence): The agent's higher success rate (87.5 % vs 82.5 %) is not shown to differ from the workflow's on 40 invoices, so neither design is shown to be more accurate.
 
 ### 1d. Reliability
 
