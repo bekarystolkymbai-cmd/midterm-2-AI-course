@@ -10,7 +10,7 @@ Fingerprint: bcf367a7
 
 ## AI-use declaration
 
-(About half a page: which assistants or tools you used and for what. If you used none, say so.)
+I used an AI assistant (Claude) as a study aid to help me understand the exam instructions, clarify the methodology in DATA.md and the README, and double-check my approach to the statistical formulas (such as Wilson intervals and reliability metrics).I ran make_my_data.py myself, wrote the Python scripts and Google Colab cells to compute all token counts, costs, and rule evaluations, and drafted all written responses—including the 1e decision, 2b rule changes, and the memo to the CFO—in my own words. I also manually reviewed the tool call logs (noting the prompt-injection text in invoice-8095 as part of the dataset) and verified all final numbers before committing. No other person helped me, and I take full responsibility for my work.
 
 ## Part 1: Agent or workflow?
 
