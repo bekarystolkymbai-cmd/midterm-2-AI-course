@@ -125,8 +125,8 @@ Why (at most 40 words): Only descriptions (302) plus the chart-style body (2700)
 
 ### Q3
 
-Number:
-Why (at most 40 words):
+Number: 1284
+Why (at most 40 words): G_0 = 500 + 0.8(−300) + 0.64(800) + 0.512(1000) = 1284. With γ = 0 it cares only about R_1, the immediate reward. A business needs long-term outcomes (trust, avoided losses) that a myopic agent sacrifices.
 
 ### Q4
 
