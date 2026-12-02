@@ -18,8 +18,8 @@ Fingerprint: bcf367a7
 
 | design | uncached input tokens | cached tokens | output tokens | cost of one invoice | cost per night | cost per year |
 |---|---|---|---|---|---|---|
-| agent | | | | | | |
-| workflow | | | | | | |
+| agent | 5353 | 22013 | 910 | 0.0121043 | 21.182525 | 7731.6216 |
+| workflow | 2067 | 1834 | 460 | 0.0045504 | 7.9632 | 2906.568 |
 
 ### 1c. Success on the test invoices
 
